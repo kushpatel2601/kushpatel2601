@@ -3,10 +3,6 @@
 </p>
 
 <p align="center">
-  <img src="assets/kush-patel.png" width="160" alt="Kush Patel" />
-</p>
-
-<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=640&lines=Building+AI+for+real+Indian+problems+%F0%9F%9A%80;HackCult+'26+%E2%80%94+3rd+Place+%40+IIT+Gandhinagar+%F0%9F%A5%89;Smart+India+Hackathon+2025+%E2%80%94+Grand+Finalist;Computer+Vision+%2B+GenAI+%2B+Full-Stack;I+ship+AI+products+end-to-end+%E2%9A%A1" alt="Typing intro" />
 </p>
 
