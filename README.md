@@ -54,7 +54,7 @@ class KushPatel:
 | 🚦 **CattleSetu**<br/>SFIC 2026 | Smart cattle tracking & road-safety prototype for Navsari Municipal Corporation | YOLOX (ONNX) · OpenCV · FastAPI · React · Leaflet | [Live](https://cattlesetu.vercel.app) · [Code](https://github.com/kushpatel2601/Cattlesetu-SFIC) |
 | 🛒 **OmniVision AI**<br/>Tic Tech Toe '26 | Real-time retail shelf monitoring, planogram compliance & Holt-Winters demand forecasting with live alerts | YOLOv8 · FastAPI · React · MongoDB · Redis | [Code](https://github.com/kushpatel2601/OmniVision-AI) |
 | 🌍 **GlobeTrotter** | Multi-city trip planner with itinerary builder, budget estimation & calendar timeline | Next.js 14 · React · SQLite | [Live](https://globe-trotter-sigma.vercel.app) · [Code](https://github.com/kushpatel2601/GlobeTrotter) |
-| ✈️ **Traveloop**<br/>Odoo × Parul '26 | Personalized travel planner — cleared the first review round | React · Node.js · TypeScript | [Live](https://traveloop-three.vercel.app) · [Code](https://github.com/kushpatel2601/Traveloop) |
+| ✈️ **Traveloop**<br/>Odoo × Parul '26 | Personalized travel planner | React · Node.js · TypeScript | [Live](https://traveloop-three.vercel.app) · [Code](https://github.com/kushpatel2601/Traveloop) |
 | 🚌 **TransitOps**<br/>Odoo Hackathon '26 | Fleet & transit operations — vehicles, routes, drivers, trips, maintenance, fuel & analytics | Node.js · Express · PostgreSQL | [Code](https://github.com/kushpatel2601/TransitOps) |
 | 👥 **Dayflow HRMS**<br/>Odoo × GCET '26 | Role-based HRMS — onboarding, attendance, leave, payroll & approvals | Next.js · Express · MongoDB | [Code](https://github.com/kushpatel2601/dayflow-odoo-hrms) |
 
@@ -67,9 +67,9 @@ class KushPatel:
 | **SFIC 2026** | Navsari Municipal Corporation problem statement | CattleSetu |
 | **Tic Tech Toe '26** | DA-IICT, Gandhinagar | OmniVision AI |
 | **Odoo Hackathon 2026** | Odoo | TransitOps |
-| **Odoo × Parul 2026** | Parul University | Traveloop — cleared first review round |
+| **Odoo × Parul 2026** | Parul University | Traveloop |
 | **Odoo × GCET 2026** | GCET | Dayflow HRMS |
-| **DevHeat 2026** | IIIT Surat | Participant |
+| **DevHeat 2026** | IIIT Surat | Portify AI |
 | **TechSprint 2026** | GDG CHARUSAT (open source) | 4 merged PRs |
 
 ## 🌱 Open Source
