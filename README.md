@@ -1,16 +1,15 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Kush%20Patel&fontSize=64&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%20Builder%20%E2%80%A2%20Founder%2C%20Certify%20Bharat&descSize=18&descAlignY=58" alt="Kush Patel" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=210&section=header&text=Kush%20Patel&fontSize=64&fontColor=FFFFFF&fontAlignY=36&animation=fadeIn&desc=Full-Stack%20Developer%20%E2%80%A2%20AI%20%26%20Computer%20Vision%20Builder&descSize=18&descAlignY=58" alt="Kush Patel" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=640&lines=Founder+%40+Certify+Bharat+%F0%9F%9A%80;HackCult+'26+%E2%80%94+3rd+Place+%40+IIT+Gandhinagar+%F0%9F%A5%89;Smart+India+Hackathon+2025+%E2%80%94+Grand+Finalist;Computer+Vision+%2B+GenAI+%2B+Full-Stack;I+ship+AI+products+end-to-end+%E2%9A%A1" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=900&color=36BCF7&center=true&vCenter=true&width=640&lines=Building+AI+for+real+Indian+problems+%F0%9F%9A%80;HackCult+'26+%E2%80%94+3rd+Place+%40+IIT+Gandhinagar+%F0%9F%A5%89;Smart+India+Hackathon+2025+%E2%80%94+Grand+Finalist;Computer+Vision+%2B+GenAI+%2B+Full-Stack;I+ship+AI+products+end-to-end+%E2%9A%A1" alt="Typing intro" />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/kush-patel-13417731a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://kushpatel2601.github.io/me/"><img src="https://img.shields.io/badge/Portfolio-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
   <a href="mailto:kushp8484@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://certifybharat.vercel.app"><img src="https://img.shields.io/badge/Certify%20Bharat-Live-FF9933?style=for-the-badge&logo=vercel&logoColor=white" alt="Certify Bharat" /></a>
 </p>
 
 ---
@@ -19,9 +18,9 @@
 
 ```python
 class KushPatel:
-    role       = "Full-Stack Developer · AI Builder · Founder"
+    role       = "Full-Stack Developer · AI Builder"
     education  = "B.Tech IT @ RNGPIT, Bardoli — CPI 8.06 (3rd Year)"
-    building   = "Certify Bharat — WhatsApp-native AI credential platform"
+    building   = "AI for agriculture, heritage & civic safety"
     focus      = ["Computer Vision", "GenAI / RAG", "Full-Stack Web"]
     leadership = ["Marketing Head @ IEEE SB RNGPIT",
                   "Campus Ambassador @ E-Cell, IIT Bombay"]
@@ -37,23 +36,14 @@ class KushPatel:
   <tr>
     <td align="center" width="33%">🥉<br/><b>3rd Place</b><br/>HackCult '26 · IIT Gandhinagar</td>
     <td align="center" width="33%">🏅<br/><b>Grand Finalist</b><br/>Smart India Hackathon 2025</td>
-    <td align="center" width="33%">🚀<br/><b>Founder</b><br/>Certify Bharat · live MVP</td>
+    <td align="center" width="33%">🎤<br/><b>Leadership</b><br/>IEEE Marketing Head · E-Cell IITB CA</td>
   </tr>
   <tr>
     <td align="center">🏁<br/><b>8+ Hackathons</b><br/>across 2025–26</td>
     <td align="center">🌱<br/><b>4 Merged PRs</b><br/>Open source · GDG CHARUSAT</td>
-    <td align="center">🌐<br/><b>6 Live Products</b><br/>Vercel · Render</td>
+    <td align="center">🌐<br/><b>5 Live Products</b><br/>Vercel · Render</td>
   </tr>
 </table>
-
-## 🚀 Flagship — [Certify Bharat](https://certifybharat.vercel.app)
-
-> **WhatsApp-native, AI-powered certificate generation, delivery & verification for Indian institutions.** Built from concept to live MVP with a co-founder; currently raising seed funding.
-
-- ⚡ **Zero-server-compute** — in-browser **WebAssembly** rendering on **Turso Edge DB**: up to **10,000 certificates per batch**, under 1 s each
-- 📲 **WhatsApp-first delivery** — **99% open rate** vs ~15% for email
-- 🧩 **7 production features** — OAuth, Razorpay/UPI billing, email dispatch, Events & Hall of Fame, WASM + **Gemini AI** Certificate Studio, QR verification with audit trail, white-label branding
-- 🔐 **Full-lifecycle credential API** (suspend · expire · renew · revoke) + public Digital Wallet for every recipient
 
 ## 🛠️ Featured Projects
 
@@ -101,8 +91,6 @@ class KushPatel:
   <img src="https://img.shields.io/badge/YOLOv8-111F68?style=flat-square&logo=yolo&logoColor=white" alt="YOLOv8" />
   <img src="https://img.shields.io/badge/EfficientNet-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="EfficientNet" />
   <img src="https://img.shields.io/badge/Gemini%20AI-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini AI" />
-  <img src="https://img.shields.io/badge/WebAssembly-654FF0?style=flat-square&logo=webassembly&logoColor=white" alt="WebAssembly" />
-  <img src="https://img.shields.io/badge/Turso-4FF8D2?style=flat-square&logo=turso&logoColor=black" alt="Turso" />
   <img src="https://img.shields.io/badge/ONNX%20Runtime-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX Runtime" />
   <img src="https://img.shields.io/badge/NLP-2E7D32?style=flat-square&logo=spacy&logoColor=white" alt="NLP" />
 </p>
