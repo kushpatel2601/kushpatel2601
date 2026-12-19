@@ -52,7 +52,7 @@ class KushPatel:
 | 🏛️ **HeritageLens**<br/>🥉 HackCult '26 | AI atlas for unstructured cultural & architectural heritage archives — answers grounded only in retrieved sources, in the asker's language | FastAPI · PostgreSQL · Gemini · TypeScript | [Live](https://heritagelens-hc26.vercel.app) · [Code](https://github.com/kushpatel2601/HeritageLens) |
 | 🐄 **GauRakshak AI** | Identifies **50 indigenous Indian cattle breeds** from a photo — fine-tuned EfficientNetB4 @ 380px, **85%+ accuracy** | TensorFlow · FastAPI · React · MongoDB Atlas | [Live](https://gau-raksha-web.onrender.com/) · [Code](https://github.com/kushpatel2601/Gau_rakshak_AI) |
 | 🚦 **CattleSetu**<br/>SFIC 2026 | Smart cattle tracking & road-safety prototype for Navsari Municipal Corporation | YOLOX (ONNX) · OpenCV · FastAPI · React · Leaflet | [Live](https://cattlesetu.vercel.app) · [Code](https://github.com/kushpatel2601/Cattlesetu-SFIC) |
-| 🛒 **OmniVision AI** | Real-time retail shelf monitoring, planogram compliance & Holt-Winters demand forecasting with live alerts | YOLOv8 · FastAPI · React · MongoDB · Redis | [Code](https://github.com/kushpatel2601/OmniVision-AI) |
+| 🛒 **OmniVision AI**<br/>Tic Tech Toe '26 | Real-time retail shelf monitoring, planogram compliance & Holt-Winters demand forecasting with live alerts | YOLOv8 · FastAPI · React · MongoDB · Redis | [Code](https://github.com/kushpatel2601/OmniVision-AI) |
 | 🌍 **GlobeTrotter** | Multi-city trip planner with itinerary builder, budget estimation & calendar timeline | Next.js 14 · React · SQLite | [Live](https://globe-trotter-sigma.vercel.app) · [Code](https://github.com/kushpatel2601/GlobeTrotter) |
 | ✈️ **Traveloop**<br/>Odoo × Parul '26 | Personalized travel planner — cleared the first review round | React · Node.js · TypeScript | [Live](https://traveloop-three.vercel.app) · [Code](https://github.com/kushpatel2601/Traveloop) |
 | 🚌 **TransitOps**<br/>Odoo Hackathon '26 | Fleet & transit operations — vehicles, routes, drivers, trips, maintenance, fuel & analytics | Node.js · Express · PostgreSQL | [Code](https://github.com/kushpatel2601/TransitOps) |
@@ -65,7 +65,7 @@ class KushPatel:
 | 🥉 **HackCult 2026** | IIT Gandhinagar | **3rd Place** — HeritageLens |
 | 🏅 **Smart India Hackathon 2025** | Government of India | **Grand Finalist** — AI-powered DPR quality assessment & risk prediction |
 | **SFIC 2026** | Navsari Municipal Corporation problem statement | CattleSetu |
-| **Tic Tech Toe '26** | DA-IICT, Gandhinagar | Participant |
+| **Tic Tech Toe '26** | DA-IICT, Gandhinagar | OmniVision AI |
 | **Odoo Hackathon 2026** | Odoo | TransitOps |
 | **Odoo × Parul 2026** | Parul University | Traveloop — cleared first review round |
 | **Odoo × GCET 2026** | GCET | Dayflow HRMS |
